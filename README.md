@@ -1,5 +1,7 @@
 # HidrateLens
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 See today's water intake from your **HidrateSpark** smart bottle on **Meta Ray-Ban Display** glasses: a progress ring, your total vs. daily goal, and how long ago you last drank.
 
 It's a personal, single-user project. Fork it and deploy your own copy.
